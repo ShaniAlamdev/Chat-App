@@ -1,0 +1,24 @@
+.typing-bubble {
+  max-width: 80px;
+  display: flex;
+  align-items: center;
+  gap: 4px; /* slightly bigger gap for natural look */
+}
+
+.typing-bubble .typing-dot {
+  display: inline-block;
+  width: 7px;      /* slightly bigger for visibility */
+  height: 7px;
+  background-color: #a1a1aa; /* text-zinc-400 */
+  border-radius: 50%;
+  animation: typing-bounce 1.4s infinite ease-in-out;
+}
+
+.typing-bubble .typing-dot.delay-0 { animation-delay: 0s; }
+.typing-bubble .typing-dot.delay-1 { animation-delay: 0.2s; }
+.typing-bubble .typing-dot.delay-2 { animation-delay: 0.4s; }
+
+@keyframes typing-bounce {
+  0%, 80%, 100% { transform: scale(0.3); } /* small base scale */
+  40% { transform: scale(1); }            /* scale up smoothly */
+}
